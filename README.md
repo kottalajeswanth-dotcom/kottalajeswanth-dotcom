@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**kottalajeswanth-dotcom/kottalajeswanth-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there 👋, I'm Jeswanth!
 
-Here are some ideas to get you started:
+### 🚀 Aspiring Developer | Tech Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 I'm currently learning programming and software development.
+- 💻 Interested in Web Development and Technology.
+- 🎯 Working towards becoming a skilled developer.
+- ⚡ Always excited to learn something new!
+
+### 🛠️ Languages and Tools
+- C
+- C++
+- Java
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kottalajeswanth-dotcom&show_icons=true&theme=tokyonight)
+
+### 🤝 Connect With Me
+- GitHub: https://github.com/kottalajeswanth-dotcom
+
+---
+⭐ Thanks for visiting my profile!
+
